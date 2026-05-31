@@ -188,6 +188,4 @@ Fonctionnalités validées :
 
 # Auteur
 
-Projet réalisé dans le cadre du module :
-
-**Programmation Mobile Android**
+AIT HMAD OUSSAMA
